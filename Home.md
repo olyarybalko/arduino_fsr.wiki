@@ -21,3 +21,5 @@ Pour trouver les constantes on a utilisé la fonction   f = fit(x,y,'exp2') dans
 Grace à l'approximation des tensions appliquées on a obtenu les courbes, qui sont illustrés aux Fig. 1.
 
 ![Approximation FSR](https://www.dropbox.com/s/2wj81xzn4f5obuo/bas_rond.png?dl=0)
+
+![](https://www.dropbox.com/s/2wj81xzn4f5obuo/bas_rond.png?dl=0)
